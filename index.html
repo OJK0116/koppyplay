@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Basketball Event Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Basketball Event Tracker</h2>
+
+<div id="players"></div>
+
+<div id="court-container">
+<img src="court.png" id="court">
+<canvas id="shots"></canvas>
+</div>
+
+<div class="buttons">
+<button onclick="setEvent('made')" class="made">Made Shot</button>
+<button onclick="setEvent('miss')" class="miss">Miss Shot</button>
+<button onclick="setEvent('turnover')" class="turnover">Turnover</button>
+<button onclick="setEvent('misspass')" class="misspass">Miss Pass</button>
+<button onclick="setEvent('foul')" class="foul">Foul</button>
+</div>
+
+<div class="buttons">
+<label>Points:</label>
+<button onclick="setPoints(1)">1</button>
+<button onclick="setPoints(2)">2</button>
+<button onclick="setPoints(3)">3</button>
+</div>
+
+<div class="buttons">
+<button onclick="undoEvent()">Undo Last</button>
+</div>
+
+<h2>Game Stats</h2>
+
+<table id="stats">
+<thead>
+<tr>
+<th>Player</th>
+<th>PTS</th>
+<th>2PT</th>
+<th>3PT</th>
+<th>TO</th>
+<th>MP</th>
+<th>Foul</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+<script src="app.js"></script>
+
+</body>
+</html>

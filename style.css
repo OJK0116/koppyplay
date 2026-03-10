@@ -1,0 +1,81 @@
+body{
+font-family:Arial;
+text-align:center;
+background:#f4f4f4;
+}
+
+#players{
+display:grid;
+grid-template-columns:repeat(4,120px);
+gap:10px;
+justify-content:center;
+margin-bottom:20px;
+}
+
+.player{
+background:white;
+border:2px solid #ccc;
+padding:10px;
+cursor:pointer;
+border-radius:6px;
+}
+
+.player.active{
+border:2px solid green;
+background:#eaffea;
+}
+
+#court-container{
+position:relative;
+width:600px;
+margin:auto;
+}
+
+#court{
+width:100%;
+display:block;
+}
+
+#shots{
+position:absolute;
+left:0;
+top:0;
+width:100%;
+height:100%;
+pointer-events:none;
+}
+
+.buttons{
+margin-top:10px;
+}
+
+button{
+padding:10px 15px;
+margin:5px;
+font-size:14px;
+border:none;
+border-radius:5px;
+color:white;
+cursor:pointer;
+}
+
+.made{background:green;}
+.miss{background:red;}
+.turnover{background:orange;}
+.misspass{background:purple;}
+.foul{background:blue;}
+#stats{
+margin:30px auto;
+border-collapse:collapse;
+width:600px;
+background:white;
+}
+
+#stats th,#stats td{
+border:1px solid #ccc;
+padding:8px;
+}
+
+#stats th{
+background:#eee;
+}
